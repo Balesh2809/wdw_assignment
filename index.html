@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Balesh Singh | Portfolio</title>
+  <link rel="stylesheet" href="/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <div class="wrapper">
+
+    <!-- HEADER -->
+    <header class="site-header">
+      <h1 class="name">Balesh Singh</h1>
+      <p class="subtitle">B.Tech CSE (AI &amp; ML) · KIET Group of Institutions · Ghaziabad</p>
+
+      <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- HOME -->
+    <section id="home" class="card">
+      <div class="card-header">
+        <h2>Home</h2>
+      </div>
+
+      <div class="card-body home-inner">
+        <div class="home-photo">
+          <!-- keep your image as images/profile.jpg -->
+          <img src="profile.jpeg" alt="Photo of Balesh">
+        </div>
+
+        <div class="home-text">
+          <p class="intro-line">
+            Hi, I’m <strong>Balesh Singh</strong>, a first-year B.Tech student in
+            <strong>Computer Science (AI &amp; ML)</strong>.
+          </p>
+          <p>
+            I study at KIET Group of Institutions, Ghaziabad. I’m learning C programming,
+            basic Python and simple web development using HTML and CSS. I like solving
+            small problems using code and understanding how each part of a program works.
+          </p>
+
+          <div class="home-buttons">
+            <a href="#projects" class="btn btn-main">View Projects</a>
+            <a href="#contact" class="btn outline">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="card">
+      <div class="card-header">
+        <h2>About Me</h2>
+      </div>
+      <div class="card-body">
+        <p>
+          I am at the beginning of my engineering journey and I am focusing on building
+          a strong base in programming and web development. I practice C programming,
+          HTML, CSS and basic Python to strengthen my fundamentals.
+        </p>
+        <p>
+          Creating this portfolio helped me understand webpage layout, structuring content
+          and keeping the design simple and readable.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="card">
+      <div class="card-header">
+        <h2>Skills</h2>
+      </div>
+      <div class="card-body">
+        <h3>Technical Skills</h3>
+        <ul class="simple-list">
+          <li>C Programming (loops, if-else, arrays)</li>
+          <li>Basic Python</li>
+          <li>HTML (page structure)</li>
+          <li>CSS (basic styling)</li>
+          <li>Introductory AI / ML concepts</li>
+        </ul>
+
+        <h3>Personal Skills</h3>
+        <ul class="simple-list">
+          <li>Curious learner</li>
+          <li>Good teamwork</li>
+          <li>Patience while debugging</li>
+          <li>Consistency and discipline</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="card card-colored">
+      <div class="card-header card-header-colored">
+        <h2>Projects</h2>
+      </div>
+
+      <div class="card-body projects-body">
+
+        <!-- 01 -->
+        <div class="project-card project-colored">
+          <div class="project-title-row">
+            <span class="project-number">01</span>
+            <h3>Air Quality Monitoring System (IoT)</h3>
+          </div>
+          <p>
+            A beginner-level IoT model using an air quality sensor and microcontroller
+            to display air quality readings. Helped me understand sensors and hardware.
+          </p>
+          <button class="project-btn" type="button">View Details (Demo)</button>
+        </div>
+
+        <!-- 02 -->
+        <div class="project-card project-colored">
+          <div class="project-title-row">
+            <span class="project-number">02</span>
+            <h3>Portfolio Website (HTML + CSS)</h3>
+          </div>
+          <p>
+            This portfolio website made using basic HTML and CSS to present my details,
+            skills and projects in a clean one-page layout.
+          </p>
+          <button class="project-btn" type="button">View Details (Demo)</button>
+        </div>
+
+        <!-- 03 – Student Grade Calculator with IMAGE -->
+        <div class="project-card project-colored">
+          <div class="project-title-row">
+            <span class="project-number">03</span>
+            <h3>Student Grade Calculator (HTML + JS)</h3>
+          </div>
+          <p>
+            A simple webpage where users enter marks for 5 subjects and it calculates
+            total, percentage and grade using JavaScript.
+          </p>
+          <div class="project-image-wrapper">
+            <!-- Screenshot of calc.html -->
+            <img src="calc.png" alt="Preview of Student Grade Calculator" class="project-image">
+          </div>
+        </div>
+
+        <!-- 04 – Login Page UI with IMAGE -->
+        <div class="project-card project-colored">
+          <div class="project-title-row">
+            <span class="project-number">04</span>
+            <h3>Login Page UI (HTML + CSS)</h3>
+          </div>
+          <p>
+            A clean login page interface using HTML and CSS with input fields, buttons
+            and simple layout for practice.
+          </p>
+          <div class="project-image-wrapper">
+            <!-- Screenshot of login-page.html -->
+            <img src="login.png" alt="Preview of Login Page UI" class="project-image">
+          </div>
+        </div>
+
+        <!-- 05 (Weather moved to last) -->
+        <div class="project-card project-colored">
+          <div class="project-title-row">
+            <span class="project-number">05</span>
+            <h3>Weather Information Page (Planned)</h3>
+          </div>
+          <p>
+            A planned project idea to fetch and display live weather details using a
+            weather API and JavaScript in the future.
+          </p>
+          <button class="project-btn" type="button">Coming Soon</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="card">
+      <div class="card-header">
+        <h2>Contact</h2>
+      </div>
+      <div class="card-body">
+        <p><strong>Email:</strong>
+          <a href="mailto:balesh6969@gmail.com">balesh6969@gmail.com</a>
+        </p>
+
+        <p><strong>GitHub:</strong>
+          <a href="https://github.com/Balesh2809" target="_blank">
+            github.com/Balesh2809
+          </a>
+        </p>
+
+        <p><strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/balesh-singh-b6609a373?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios"
+             target="_blank">
+            linkedin.com/in/balesh-singh
+          </a>
+        </p>
+
+        <p><strong>City:</strong> Ghaziabad</p>
+
+        <form class="contact-form">
+          <label>Your Name</label>
+          <input type="text">
+
+          <label>Your Email</label>
+          <input type="email">
+
+          <label>Message</label>
+          <textarea rows="4"></textarea>
+
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <p>© 2025 Balesh Singh</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

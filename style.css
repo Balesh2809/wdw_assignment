@@ -1,0 +1,280 @@
+/* ===== Basic reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ===== Background & base text ===== */
+body {
+  background: linear-gradient(to bottom, #eef1f6, #f6f7fb);
+  font-family: Arial, sans-serif;
+  color: #222;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* ===== Wrapper ===== */
+.wrapper {
+  max-width: 900px;
+  margin: 20px auto;
+  background-color: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #d2d6df;
+}
+
+/* ===== Header ===== */
+.site-header {
+  text-align: center;
+  padding: 20px 15px 14px;
+  background-color: #f3f6fb;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 1px solid #d2d6df;
+}
+
+.name {
+  font-size: 28px;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #4b5563;
+}
+
+/* Navbar */
+.navbar {
+  margin-top: 10px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1f2933;
+  padding: 7px 14px;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.navbar a:hover {
+  background-color: #e0eaff;
+}
+
+/* ===== Card ===== */
+.card {
+  margin: 18px 12px 20px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+.card-header {
+  padding: 10px 12px;
+  background-color: #f3f4f6;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 6px 6px 0 0;
+}
+
+.card-header h2 {
+  font-size: 20px;
+  letter-spacing: 0.3px;
+}
+
+.card-body {
+  padding: 12px 12px 14px;
+}
+
+/* General text inside card */
+.card-body p {
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+/* ===== Special colored card for Projects ===== */
+.card-colored {
+  border-left: 6px solid #2563eb;
+}
+
+.card-header-colored {
+  background-color: #e0e7ff;
+  border-bottom-color: #bcc8ff;
+}
+
+/* ===== Home section layout ===== */
+.home-inner {
+  overflow: auto; /* clears float for image */
+}
+
+.home-photo {
+  float: right;
+  width: 130px;
+  margin-left: 16px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.home-photo img {
+  width: 130px;
+  height: 130px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 3px solid #1f2937;
+}
+
+.intro-line {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* ===== Buttons ===== */
+.btn {
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+  border: 1px solid #1f45d1;
+  margin-right: 6px;
+  margin-top: 6px;
+}
+
+.btn:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-main {
+  background-color: #1e3a8a;
+  border-color: #1e3a8a;
+  box-shadow: 0 3px 8px rgba(30, 58, 138, 0.4);
+}
+
+.btn-main:hover {
+  background-color: #152c6a;
+}
+
+.btn.outline {
+  background-color: #ffffff;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+.btn.outline:hover {
+  background-color: #eaf1ff;
+}
+
+/* ===== Lists ===== */
+.simple-list {
+  list-style-type: disc;
+  margin-left: 20px;
+  margin-bottom: 6px;
+}
+
+.simple-list li {
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+/* Headings inside sections (Skills etc.) */
+.card-body h3 {
+  font-size: 18px;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+/* ===== Projects ===== */
+.projects-body {
+  margin-top: 4px;
+}
+
+.project-card {
+  background-color: #eef2ff;
+  border: 1px solid #c7d4ff;
+  border-radius: 6px;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.project-title-row {
+  margin-bottom: 6px;
+}
+
+.project-number {
+  background-color: #2563eb;
+  color: white;
+  width: 22px;
+  height: 22px;
+  display: inline-block;
+  text-align: center;
+  line-height: 22px;
+  border-radius: 4px;
+  margin-right: 6px;
+  font-size: 13px;
+}
+
+.project-card h3 {
+  display: inline-block;
+  font-size: 16px;
+}
+
+/* Project buttons */
+.project-btn {
+  background-color: #2563eb;
+  color: white;
+  padding: 7px 14px;
+  border-radius: 4px;
+  font-size: 14px;
+  display: inline-block;
+  margin-top: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.project-btn:hover {
+  background-color: #1c4ed8;
+}
+
+/* Project images (for calc + login) */
+.project-image-wrapper {
+  margin-top: 8px;
+}
+
+.project-image {
+  width: 100%;
+  border-radius: 5px;
+  border: 1px solid #c7d4ff;
+  display: block;
+}
+
+/* ===== Contact form ===== */
+.contact-form label {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #9ca3af;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  text-align: center;
+  font-size: 13px;
+  color: #4b5563;
+  padding: 10px 0 14px;
+}
